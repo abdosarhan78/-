@@ -1,0 +1,14 @@
+quran-research/
+│
+├── index.html          (ملف)
+├── css/                (مجلد فرعي)
+│   └── style.css       (ملف داخل مجلد css)
+├── js/                 (مجلد فرعي)
+│   ├── data.js         (ملف)
+│   ├── search.js       (ملف)
+│   └── main.js         (ملف)
+└── pages/              (مجلد فرعي)
+    ├── rules.html      (ملف)
+    ├── tools.html      (ملف)
+    ├── topics.html     (ملف)
+    └── tarteel.html    (ملف)
